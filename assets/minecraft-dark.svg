@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 133" width="384" height="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" fill="#e4e6ed" role="img">
+  <title>Minecraft / Paper, Spigot, Bukkit, Fabric, Velocity</title>
+  <text x="192" y="24" font-size="16.5" font-weight="600" letter-spacing="-.52" fill="#c5b7df">Minecraft</text>
+  <circle cx="42" cy="68" r="22.5" fill="#262931"/>
+  <svg x="29.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path d="M2 12.6 29 3l-7.5 26-7.7-8.5 8.6-10.2-11.2 7.3L2 14q-1.6-.7 0-1.4ZM11 20l5 4-5 3Z"/></svg>
+  <text x="42" y="113" font-size="13.25" font-weight="500" letter-spacing="-.26">Paper</text>
+  <circle cx="117" cy="68" r="22.5" fill="#262931"/>
+  <svg x="104.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path d="M2 10H6V22H2ZM8 12H12V9H19V12H22Q29 12 29 19V21H22V19Q22 18 20 18Q16 23 11 18H8ZM9 3H22V6.5H17V8H14V6.5H9ZM25.5 22.5Q31.8 30.5 25.5 30.5Q19.2 30.5 25.5 22.5Z"/></svg>
+  <text x="117" y="113" font-size="13.25" font-weight="500" letter-spacing="-.26">Spigot</text>
+  <circle cx="192" cy="68" r="22.5" fill="#262931"/>
+  <svg x="179.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path fill-rule="evenodd" d="M2 8c0-7.6 28-7.6 28 0l-3.7 16c-1.3 7-19.3 7-20.6 0L2 8Zm3 0c0 3.8 22 3.8 22 0S5 4.2 5 8Zm2.4 5L9 22.5q.5 2 3.6 2.8L11 14Z"/></svg>
+  <text x="192" y="113" font-size="13.25" font-weight="500" letter-spacing="-.26">Bukkit</text>
+  <circle cx="267" cy="68" r="22.5" fill="#262931"/>
+  <svg x="254.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path fill-rule="evenodd" d="M3 7l13-6 13 6v18l-13 6L3 25V7Zm3 1 10 5 10-5-10-4L6 8Zm0 4v3l9 4v-3l-9-4Zm0 6v5l9 4v-5l-9-4Zm11-2v11l9-4V12l-9 4ZM10 8l6 3 6-3-6-2-6 2Z"/></svg>
+  <text x="267" y="113" font-size="13.25" font-weight="500" letter-spacing="-.26">Fabric</text>
+  <circle cx="342" cy="68" r="22.5" fill="#262931"/>
+  <svg x="329.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path d="M1 4h7.5l8 13.6 4-7h-5.3L11.6 4H31L16.5 29Z"/></svg>
+  <text x="342" y="113" font-size="13.25" font-weight="500" letter-spacing="-.26">Velocity</text>
+</svg>
