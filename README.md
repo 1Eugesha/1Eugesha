@@ -17,6 +17,17 @@
 ## Мой стек
 
 <p align="center">
+  <a href="https://claude.ai/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/claude-dark.svg">
+    <img width="360" src="./assets/claude-light.svg" alt="Claude / Anthropic">
+  </picture></a>
+  <a href="https://openai.com/codex/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/codex-dark.svg">
+    <img width="360" src="./assets/codex-light.svg" alt="Codex / OpenAI">
+  </picture></a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.svg">
     <img width="360" src="./assets/design-light.svg" alt="Дизайн и 3D / Figma, Photoshop, Illustrator, Blender">
@@ -61,5 +72,5 @@
 </p>
 
 <p align="center">
-  <a href="https://1eugesha.com/"><img width="190" src="./assets/nap.svg" alt="Спящий котик на 1eugesha.com"></a>
+  <a href="https://1eugesha.com/"><img width="294" src="./assets/nap.svg" alt="Спящий котик на 1eugesha.com"></a>
 </p>
