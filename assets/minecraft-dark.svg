@@ -2,18 +2,18 @@
   <title>Minecraft / Paper, Spigot, Bukkit, Fabric, Velocity</title>
   <text x="192" y="24" font-size="16.5" font-weight="600" letter-spacing="-.52" fill="#c5b7df">Minecraft</text>
   <circle cx="42" cy="68" r="22.5" fill="#262931"/>
-  <svg x="29.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path d="M2 12.6 29 3l-7.5 26-7.7-8.5 8.6-10.2-11.2 7.3L2 14q-1.6-.7 0-1.4ZM11 20l5 4-5 3Z"/></svg>
+  <svg x="29.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path d="M29.5 1.1c.9-.48 1.76.21 1.6 1.24l-4.25 25.57a1.1 1.1 0 0 1-1.49.85l-7.64-3.1-4.11 4.93c-.72.83-1.98.35-1.98-.7v-5.92L26.3 6.14 8.29 21.67l-6.64-2.71a1.08 1.08 0 0 1-.12-1.93Z"/></svg>
   <text x="42" y="113" font-size="13.25" font-weight="500" letter-spacing="-.26">Paper</text>
   <circle cx="117" cy="68" r="22.5" fill="#262931"/>
-  <svg x="104.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path d="M2 10H6V22H2ZM8 12H12V9H19V12H22Q29 12 29 19V21H22V19Q22 18 20 18Q16 23 11 18H8ZM9 3H22V6.5H17V8H14V6.5H9ZM25.5 22.5Q31.8 30.5 25.5 30.5Q19.2 30.5 25.5 22.5Z"/></svg>
+  <svg x="104.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path d="m11 3.42 4.2.22c1-1.1 2.75-1.1 3.7 0l4.6-.26v2l-5.23-.12-.1 4.18 1.29.2.18 2.06.89.51.7 3.25c.7 1.7 2.07 2.08 4.1 3.08 1.66.83 2.57 1.82 3.4 3.87l1.13.29L31 25.56c-1.41 1.69-4.84 2.52-7.82 2.42l-1.03-3.02c.95-.52 1.55-1.05 1.07-1.96-3.69 1.09-7.89 1.31-11.06.47l-3.92-.24-.43.67-2.11.08c-.47 1.04-1.76 1.04-2.19 0l-2.2-.26c-.75-1.7-.75-4.48 0-6.08l2.2-.24c.44-1.13 1.74-1.13 2.19 0l2.11.11.43.63 3.04-.1q1.42-.25 1.78-1.8l.83-4.22.9-.42.16-2.01 1.19-.24-.04-4.07-5.1.15Z"/></svg>
   <text x="117" y="113" font-size="13.25" font-weight="500" letter-spacing="-.26">Spigot</text>
   <circle cx="192" cy="68" r="22.5" fill="#262931"/>
-  <svg x="179.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path fill-rule="evenodd" d="M2 8c0-7.6 28-7.6 28 0l-3.7 16c-1.3 7-19.3 7-20.6 0L2 8Zm3 0c0 3.8 22 3.8 22 0S5 4.2 5 8Zm2.4 5L9 22.5q.5 2 3.6 2.8L11 14Z"/></svg>
+  <svg x="179.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path fill-rule="evenodd" d="M2.1 9C-.2 6.28 5.2 2.64 9 2.64c1.4 0 1.62-1.3 3.87-1.3 1.37 0 1.83.57 3.7.57 2.64 0 2.89 1.13 4.51 1.13C24.56 3.04 32 6.4 29.61 9l-3.79 17.73c-1.48 5.56-18.01 5.56-19.63 0L2.1 9ZM4.2 8.2c.47 2.12 5.36 4.08 11.88 4.08q2.59 0 4.78-.41v3.32a1.37 1.37 0 1 0 2.74 0v-4.03c2.32-.8 4.11-1.84 4.19-2.94-1.72 1.02-3.39 1.38-5.1 1.47-1.16-2.75-2.48 1.61-5.64.27a2.81 2.81 0 0 1-3.79.22c-2.44 1.07-5.53-2.46-5.96-.82L4.2 8.2Zm3.12 5.41 2.41 11.56q.21 1.16 2.91 1.73l-1.53-12.14Zm15.02 4.1c-1.48 1.98-1.91 4.27 0 4.27s1.49-2.34 0-4.27Z"/></svg>
   <text x="192" y="113" font-size="13.25" font-weight="500" letter-spacing="-.26">Bukkit</text>
   <circle cx="267" cy="68" r="22.5" fill="#262931"/>
-  <svg x="254.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path fill-rule="evenodd" d="M3 7l13-6 13 6v18l-13 6L3 25V7Zm3 1 10 5 10-5-10-4L6 8Zm0 4v3l9 4v-3l-9-4Zm0 6v5l9 4v-5l-9-4Zm11-2v11l9-4V12l-9 4ZM10 8l6 3 6-3-6-2-6 2Z"/></svg>
+  <svg x="254.5" y="55.5" width="25" height="25" viewBox="0 0 14 14" color="#fff" fill="#fff"><path transform="translate(.5)" fill-rule="evenodd" d="M7 0h1v1h1v1h1v1h1v1h1v1h1v2h-1v1h-2v1H9v1H8v1H7v2H6v1H4v-1H3v-1H2v-1H1v-1H0V8h1V7h1V6h1V5h1V4h1V3h1V1h1ZM6 1v2h1v1h1v1h1v1h1v2h2V7h-1V6h-1V5H9V4H8V3H7V1ZM1 8v2h1v1h1v1h2v-1H4v-1H3V9H2V8Z"/></svg>
   <text x="267" y="113" font-size="13.25" font-weight="500" letter-spacing="-.26">Fabric</text>
   <circle cx="342" cy="68" r="22.5" fill="#262931"/>
-  <svg x="329.5" y="55.5" width="25" height="25" viewBox="0 0 32 32" color="#fff" fill="#fff"><path d="M1 4h7.5l8 13.6 4-7h-5.3L11.6 4H31L16.5 29Z"/></svg>
+  <svg x="329.5" y="55.5" width="25" height="25" viewBox="0 0 36 36" color="#fff" fill="#fff"><path fill-rule="evenodd" d="M4.6 11.54 11.71 10a1.25 1.25 0 0 1 1.21.45l4.28 5.87a1.22 1.22 0 0 1 .07 1.3l-3.46 6.32a1.25 1.25 0 0 1-.87.64l-7.13 1.48a1.24 1.24 0 0 1-1.22-.48L.4 19.79a1.24 1.24 0 0 1-.07-1.36l3.42-6.26q.28-.49.85-.63ZM3.22 18.2a.98.98 0 0 0 .4 1.92l4.65-.95 2.77 3.77a.98.98 0 1 0 1.58-1.15L9.84 18l2.26-4.12a.98.98 0 0 0-1.72-.93l-2.26 4.13Z"/><path d="M16.28 12.32h15.65a.87.87 0 1 1 0 1.74h-7.9a.8.8 0 0 0 0 1.6h4.91a.86.86 0 0 1 0 1.72H21.43a.81.81 0 1 0 0 1.62h13.24a.88.88 0 1 1 0 1.76h-8.04a.77.77 0 1 0 0 1.54h3.49a.85.85 0 1 1 0 1.7H16.3l2.93-5.41a3 3 0 0 0-.16-2.83Z"/><circle cx="32.75" cy="16.52" r=".92"/></svg>
   <text x="342" y="113" font-size="13.25" font-weight="500" letter-spacing="-.26">Velocity</text>
 </svg>
